@@ -1,0 +1,40 @@
+# Executables
+*.exe
+*.out
+*.elf
+*.bin
+*.hex
+*.axf
+
+# Object files
+*.o
+*.obj
+
+# Static and dynamic libraries
+*.a
+*.so
+*.dll
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# Build directories
+build/
+dist/
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Editor folders
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
